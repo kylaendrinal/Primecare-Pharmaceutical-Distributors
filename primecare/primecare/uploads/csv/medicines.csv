@@ -1,0 +1,7 @@
+name,category,stock,expiry_date,image,pieces_per_box
+Paracetamol,Tablet,100,2027-01-01,para.jpg,10
+Bioflu,Capsule,50,2027-06-01,bioflu.jpg,12
+Neozep,Tablet,80,2026-12-01,neozep.jpg,10
+Ibuprofen,Suspension,30,2026-12-31,ibuprofen.jpg,1
+Amoxicillin,Capsule,120,2027-04-20,amoxicillin.jpg,8
+try,Capsule,120,2027=04-20,amoxcillin.jpg,8
